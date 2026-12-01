@@ -17,7 +17,7 @@
   "YouTubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_kq-b94pgP0rjOM6n1QF8FQJKTT8n9PcXw",
   "Deezer": "https://www.deezer.com/album/1145766321",
   "spotify_embed": "<iframe src=\"https://open.spotify.com/embed/album/0AMA37Dsie3J6VB4qYGNLa\" width=\"100%\" height=\"352\" frameBorder=\"0\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
-  "youtube_embed": null,
+  "youtube_embed": "https://www.youtube.com/embed/Qx7xI5vOwH4",
   "Cover": {
     "url": "/images/music/the-long-march.jpg",
     "formats": {
