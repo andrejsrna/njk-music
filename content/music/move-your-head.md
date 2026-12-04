@@ -74,6 +74,17 @@ Released through 5767746 Records DK, the five-track project balances glitchy per
 - Release date: May 23, 2026
 - UPC: 825259138669
 
+## Watch on YouTube
+
+Videos premiere on the [Chill Music Motif YouTube channel](https://www.youtube.com/channel/UCNKl4WgVcyzuejcbrwjA4kw) and are collected in the [Move Your Head playlist](https://www.youtube.com/playlist?list=PLX_jb0mXy_8A):
+
+- [Full EP mix](https://youtu.be/Wv_mv96q1mE), December 11, 2026
+- [Slice and Dice](https://youtu.be/TTVEOYCZ048), December 15, 2026
+- [Pump and Dump](https://youtu.be/TfDbBvqgIHw), December 20, 2026
+- [From The Bottom](https://youtu.be/mKjjxk2hG3Y), December 26, 2026
+- [I Heard That](https://youtu.be/qHVNNBsZ_Iw), December 31, 2026
+- [Let's Do It](https://youtu.be/iziZaUjb5rA), January 5, 2027
+
 ## Licensing & usage
 
 Chill Music Motif releases are designed for creator-friendly listening contexts, but usage terms can vary by platform and project. For monetized video, brand work, or campaign placement, check the release page and contact NJK Music if you need clearance details.

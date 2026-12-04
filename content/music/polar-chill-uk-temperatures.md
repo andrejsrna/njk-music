@@ -64,6 +64,17 @@ For creators, streamers, and listeners who want **downtempo chill music** for co
 - Calm lifestyle edits, travel fragments, and reflective social content
 - Background music for cafes, reading playlists, and late-night focus blocks
 
+## Watch on YouTube
+
+Videos premiere on the [Chill Music Motif YouTube channel](https://www.youtube.com/channel/UCNKl4WgVcyzuejcbrwjA4kw) and are collected in the [Polar Chill playlist](https://www.youtube.com/playlist?list=PLBcCgyHJD-Kw):
+
+- [Full EP mix](https://youtu.be/jb28O8q5iOQ), December 10, 2026
+- [Calm Crossword Clue](https://youtu.be/-ytw1fPpqHw), December 14, 2026
+- [Forest Focus](https://youtu.be/GvDiYJGQNFg), December 19, 2026
+- [Nello Super Calm](https://youtu.be/zM-EIpquOA8), December 25, 2026
+- [Pasteurised orange juice](https://youtu.be/tY0plQ8rgtA), December 29, 2026
+- [Study group kdrama](https://youtu.be/3NO0R4tSBFM), January 3, 2027
+
 ## Licensing & usage
 
 Chill Music Motif releases are designed for creator-friendly listening contexts, but usage terms can vary by platform and project. For monetized video, brand work, or campaign placement, check the release page and contact NJK Music if you need clearance details.

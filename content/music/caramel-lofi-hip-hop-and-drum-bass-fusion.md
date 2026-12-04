@@ -64,6 +64,17 @@ For listeners and creators looking for **lofi drum and bass** with mellow hip ho
 - Relaxed lifestyle edits, cafe visuals, and mellow social content
 - Drum & bass playlists that need a softer, lofi-leaning moment
 
+## Watch on YouTube
+
+Videos premiere on the [Chill Music Motif YouTube channel](https://www.youtube.com/channel/UCNKl4WgVcyzuejcbrwjA4kw) and are collected in the [Caramel playlist](https://www.youtube.com/playlist?list=PLbzQ-Oet1Vr8):
+
+- [Full EP mix](https://youtu.be/yBgK3ILDDe4), December 9, 2026
+- [Caramel](https://youtu.be/0IBKL_RXOOg), December 13, 2026
+- [No Worries](https://youtu.be/VhqPuHUmPN0), December 17, 2026
+- [Sweaty Shirt](https://youtu.be/7eOC9epa4Oo), December 24, 2026
+- [Let Me Cry](https://youtu.be/HEfBQ9R7fFA), December 28, 2026
+- [Past, Present, Future](https://youtu.be/c-YORHxksCc), January 2, 2027
+
 ## Licensing & usage
 
 Chill Music Motif releases are designed for creator-friendly listening contexts, but usage terms can vary by platform and project. For monetized video, brand work, or campaign placement, check the release page and contact NJK Music if you need clearance details.

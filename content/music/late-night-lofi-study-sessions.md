@@ -49,3 +49,22 @@ Find your night-time focus with **Late Night LoFi Study Sessions**, the debut dr
 3. Relaxed cafe ambience for boutique spaces, bookstores, and creative studios.
 
 Stay grounded, avoid audio fatigue, and keep the focus lights on with Chill Music Motif.
+
+## Watch on YouTube
+
+Videos premiere on the [Chill Music Motif YouTube channel](https://www.youtube.com/channel/UCNKl4WgVcyzuejcbrwjA4kw) and are collected in the [Late Night LoFi Study Sessions playlist](https://www.youtube.com/playlist?list=PLD14UJ1TVIwk):
+
+- [Full EP mix](https://youtu.be/A6zUVCxzgZY), December 8, 2026
+- [Desk Lamp Glow](https://youtu.be/JjZmNllm0Z0), December 12, 2026
+- [Notebook Pages](https://youtu.be/qL8RXCWjL4c), December 16, 2026
+- [Quiet Study Corner](https://youtu.be/8r2JNQhYrG4), December 22, 2026
+- [Midnight Coffee Steam](https://youtu.be/J0yFWhmGsts), December 27, 2026
+- [Late Night Typing](https://youtu.be/2eC_Lrr6dtI), January 1, 2027
+- [Window Reflections](https://youtu.be/rsvEgUEtrrY), January 7, 2027
+- [Still Awake](https://youtu.be/6rKe7oahvAo), January 8, 2027
+- [Focus Mode](https://youtu.be/-1WHjZdQB04), January 9, 2027
+- [Silent Apartment](https://youtu.be/wObjmStDSSk), January 10, 2027
+- [2AM Thoughts](https://youtu.be/13GREN9Vfzg), January 11, 2027
+- [Faded Notes](https://youtu.be/Cp9eQjpzI0c), January 12, 2027
+- [Calm Mindset](https://youtu.be/IKbBbPlqdVQ), January 13, 2027
+- [Distant Streetlights](https://youtu.be/nPAXrbS8QnM), January 14, 2027

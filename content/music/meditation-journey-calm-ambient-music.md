@@ -60,3 +60,15 @@ Transform every slow-form project with **Meditation Journey: Calm Ambient Music*
 5. Long-form background music for nature visuals, minimalist edits, and quiet playlist programming.
 
 Pair the piece with soft spoken intentions, nature footage, or minimal visual loops to craft immersive calm-listening experiences. Bring a grounded, serene mood to your community and build long-form ambient journeys with Calm Spirit Music.
+
+## Watch on YouTube
+
+Videos premiere on the [Calm Spirit Music YouTube channel](https://www.youtube.com/channel/UC23lQuIQiitXciQE6RdtL-A) and are collected in the [Meditation Journey playlist](https://www.youtube.com/playlist?list=PLGXuZ4lKMeE8):
+
+- [Full EP mix](https://youtu.be/N9xkQoMUXkk), December 6, 2026
+- [Morning Zen Flow](https://youtu.be/T96xbkyAJG0), December 10, 2026
+- [Healing Breath](https://youtu.be/RkoXvE2W3wM), December 15, 2026
+- [Spirit Awakening](https://youtu.be/q8hai1LArHc), December 18, 2026
+- [Inner Peace](https://youtu.be/dg_G9vWzwMU), December 20, 2026
+- [Sacred Silence](https://youtu.be/HQ1jPKOT5o8), December 22, 2026
+- [Evening Calm](https://youtu.be/g29rPvI1uHo), December 24, 2026

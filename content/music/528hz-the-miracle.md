@@ -43,3 +43,9 @@
 - Relaxation playlists and quiet background listening
 - Minimal ambient scenes, nature visuals, and study content
 - Sleep and nighttime wind-down playlists
+
+## Watch on YouTube
+
+Videos premiere on the [Calm Spirit Music YouTube channel](https://www.youtube.com/channel/UC23lQuIQiitXciQE6RdtL-A):
+
+- [528Hz The Miracle](https://youtu.be/8o5PuaiMzRI), December 12, 2026

@@ -64,6 +64,17 @@ For listeners and creators looking for **calm downtempo house** with clean textu
 - Cafe, studio, retail, and lifestyle environments that need gentle rhythmic energy
 - Reflective visual edits, travel fragments, and low-pressure creator backdrops
 
+## Watch on YouTube
+
+Videos premiere on the [Calm Spirit Music YouTube channel](https://www.youtube.com/channel/UC23lQuIQiitXciQE6RdtL-A) and are collected in the [Calm Kettle playlist](https://www.youtube.com/playlist?list=PLMhFyR19rJ4Y):
+
+- [Full EP mix](https://youtu.be/8nVSil8E-lI), December 8, 2026
+- [Calm Kettle](https://youtu.be/7hhEIJX4KFo), December 13, 2026
+- [Losing Myself](https://youtu.be/0zDP1IKAAT4), December 17, 2026
+- [Right Hemisphere](https://youtu.be/-j7Ie26CEOo), December 19, 2026
+- [Buzzy Speaker](https://youtu.be/85iavG8od18), December 21, 2026
+- [Myslivec](https://youtu.be/YwRAmORcMpI), December 23, 2026
+
 ## Licensing & usage
 
 Calm Spirit Music releases are built for serene listening and creator-friendly contexts, but usage terms can vary by platform and project. For monetized video, brand work, or campaign placement, check the release page and contact NJK Music if you need clearance details.
