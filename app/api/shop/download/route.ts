@@ -39,11 +39,12 @@ export async function GET(request: NextRequest) {
 
   await prisma.orderItem.update({ where: { id: item.id }, data: { downloadCount: { increment: 1 } } });
 
-  const name = (item.product.fileName || "track.wav").replace(/[^\w.\- ]/g, "");
+  const full = (item.product.fileName || "track.wav").replace(/[\r\n"\\/]/g, "");
+  const ascii = full.normalize("NFKD").replace(/[^\w.\-()&,' ]/g, "");
   const headers = new Headers({
     "Cache-Control": "private, no-store",
     "Content-Type": obj.ContentType || "audio/wav",
-    "Content-Disposition": `attachment; filename="${name}"`,
+    "Content-Disposition": `attachment; filename="${ascii}"; filename*=UTF-8''${encodeURIComponent(full).replace(/['()*]/g, (c) => `%${c.charCodeAt(0).toString(16).toUpperCase()}`)}`,
   });
   if (obj.ContentLength) headers.set("Content-Length", String(obj.ContentLength));
   return new NextResponse(Readable.toWeb(obj.Body as Readable) as ReadableStream, { status: 200, headers });

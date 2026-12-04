@@ -3,7 +3,10 @@
  *   npx tsx scripts/upload-ep.ts <release-slug> <ep.zip> <01 Track.wav> <02 Track.wav> ...
  * Track order = argument order; track title = file name without number prefix and extension.
  * Products: `<release>` (ZIP, title "<Release> (full EP)") and `<release>--<track-slug>` (WAV, title "<Track> (<Release>)").
- * Env: same as upload-wav.ts. Flags: --dry-run, --ep-price=<cents>.
+ * Files may use DnB Doctor naming ("01 Artist - Title.wav", "<Release> (WAV).zip"): pass --artist="<Artist>" to strip
+ * the "Artist - " prefix from track titles/slugs; the stored download fileName keeps the real file name.
+ * Single release: upload-ep.ts <release-slug> --single <01 Artist - Title.wav>  → one WAV product `<release>` (150 cents).
+ * Env: same as upload-wav.ts. Flags: --dry-run, --ep-price=<cents>, --artist=<name>, --single.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -25,6 +28,8 @@ const s3 = new S3Client({ region: "auto", endpoint, forcePathStyle: true, creden
 const DRY = process.argv.includes("--dry-run");
 const EP_PRICE = Number(process.argv.find((a) => a.startsWith("--ep-price="))?.split("=")[1] ?? 500);
 const TRACK_PRICE = 150;
+const ARTIST = process.argv.find((a) => a.startsWith("--artist="))?.slice("--artist=".length);
+const SINGLE = process.argv.includes("--single");
 const PREVIEW_SECONDS = 90;
 const slugify = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[^\w\s-]/g, "").trim().replace(/[\s_]+/g, "-");
 
@@ -43,20 +48,29 @@ async function put(slug: string, title: string, price: number, file: string, ext
   const previewKey = `njk/previews/${randomBytes(8).toString("hex")}/${slug}.mp3`;
   await s3.send(new PutObjectCommand({ Bucket: bucket, Key: previewKey, Body: makePreview(previewFrom), ContentType: "audio/mpeg" }));
   await new Upload({ client: s3, params: { Bucket: bucket, Key: key, Body: fs.createReadStream(file), ContentType: ext === "zip" ? "application/zip" : "audio/wav" } }).done();
-  const data = { title, priceCents: price, active: true, fileKey: key, fileName: `${slug}.${ext}`, fileSize: size, previewKey };
+  const fileName = ARTIST ? path.basename(file) : `${slug}.${ext}`;
+  const data = { title, priceCents: price, active: true, fileKey: key, fileName, fileSize: size, previewKey };
   await prisma.product.upsert({ where: { slug }, create: { slug, ...data }, update: data });
   console.log(`OK ${slug} "${title}" ${price}c ${(size / 1e6).toFixed(1)} MB`);
 }
 
 async function main() {
-  const [release, zip, ...wavs] = process.argv.slice(2).filter((a) => !a.startsWith("--"));
-  if (!release || !zip?.endsWith(".zip") || !wavs.length) throw new Error("usage: upload-ep.ts <release-slug> <ep.zip> <track.wav>...");
+  const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+  const release = args[0];
   const md = path.join(__dirname, "..", "content", "music", `${release}.md`);
-  if (!fs.existsSync(md)) throw new Error(`no content/music/${release}.md`);
-  const releaseTitle = (parseMarkdown<{ Title?: string }>(fs.readFileSync(md, "utf8")).metadata.Title || release).split(":")[0].trim();
+  if (!release || !fs.existsSync(md)) throw new Error(`no content/music/${release}.md`);
+  const fullTitle = parseMarkdown<{ Title?: string }>(fs.readFileSync(md, "utf8")).metadata.Title || release;
+  if (SINGLE) {
+    if (args.length !== 2 || !args[1].endsWith(".wav")) throw new Error("usage: upload-ep.ts <release-slug> --single <track.wav>");
+    return put(release, fullTitle, TRACK_PRICE, args[1], "wav", args[1]);
+  }
+  const [, zip, ...wavs] = args;
+  if (!zip?.endsWith(".zip") || !wavs.length) throw new Error("usage: upload-ep.ts <release-slug> <ep.zip> <track.wav>...");
+  const releaseTitle = fullTitle.split(":")[0].trim();
   await put(release, `${releaseTitle} (full EP)`, EP_PRICE, zip, "zip", wavs[0]);
   for (const wav of wavs) {
-    const name = path.basename(wav).replace(/\.wav$/i, "").replace(/^\d+[\s._-]+/, "").trim();
+    let name = path.basename(wav).replace(/\.wav$/i, "").replace(/^\d+[\s._-]+/, "").trim();
+    if (ARTIST && name.startsWith(`${ARTIST} - `)) name = name.slice(ARTIST.length + 3).trim();
     await put(`${release}--${slugify(name)}`, `${name} (${releaseTitle})`, TRACK_PRICE, wav, "wav", wav);
   }
 }
