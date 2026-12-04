@@ -6,7 +6,8 @@
  * Files may use DnB Doctor naming ("01 Artist - Title.wav", "<Release> (WAV).zip"): pass --artist="<Artist>" to strip
  * the "Artist - " prefix from track titles/slugs; the stored download fileName keeps the real file name.
  * Single release: upload-ep.ts <release-slug> --single <01 Artist - Title.wav>  → one WAV product `<release>` (150 cents).
- * Env: same as upload-wav.ts. Flags: --dry-run, --ep-price=<cents>, --artist=<name>, --single.
+ * Partial release (only some masters available): upload-ep.ts <release-slug> --tracks-only <track.wav>... → per-track products, no ZIP.
+ * Env: same as upload-wav.ts. Flags: --dry-run, --ep-price=<cents>, --artist=<name>, --single, --tracks-only.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -30,6 +31,7 @@ const EP_PRICE = Number(process.argv.find((a) => a.startsWith("--ep-price="))?.s
 const TRACK_PRICE = 150;
 const ARTIST = process.argv.find((a) => a.startsWith("--artist="))?.slice("--artist=".length);
 const SINGLE = process.argv.includes("--single");
+const TRACKS_ONLY = process.argv.includes("--tracks-only");
 const PREVIEW_SECONDS = 90;
 const slugify = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[^\w\s-]/g, "").trim().replace(/[\s_]+/g, "-");
 
@@ -64,10 +66,11 @@ async function main() {
     if (args.length !== 2 || !args[1].endsWith(".wav")) throw new Error("usage: upload-ep.ts <release-slug> --single <track.wav>");
     return put(release, fullTitle, TRACK_PRICE, args[1], "wav", args[1]);
   }
-  const [, zip, ...wavs] = args;
-  if (!zip?.endsWith(".zip") || !wavs.length) throw new Error("usage: upload-ep.ts <release-slug> <ep.zip> <track.wav>...");
   const releaseTitle = fullTitle.split(":")[0].trim();
-  await put(release, `${releaseTitle} (full EP)`, EP_PRICE, zip, "zip", wavs[0]);
+  const [, zip, ...rest] = args;
+  const wavs = TRACKS_ONLY ? args.slice(1) : rest;
+  if (!wavs.length || (!TRACKS_ONLY && !zip?.endsWith(".zip"))) throw new Error("usage: upload-ep.ts <release-slug> <ep.zip> <track.wav>...");
+  if (!TRACKS_ONLY) await put(release, `${releaseTitle} (full EP)`, EP_PRICE, zip, "zip", wavs[0]);
   for (const wav of wavs) {
     let name = path.basename(wav).replace(/\.wav$/i, "").replace(/^\d+[\s._-]+/, "").trim();
     if (ARTIST && name.startsWith(`${ARTIST} - `)) name = name.slice(ARTIST.length + 3).trim();
