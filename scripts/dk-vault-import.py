@@ -36,7 +36,10 @@ def run(slug):
             if 'audio' not in hdr.lower(): raise RuntimeError(f"not audio for {t['title']}: {hdr[:300]}")
         info = sh(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_name,sample_rate,channels:format=duration,format_name', '-of', 'json', raw])
         j = json.loads(info); st = j['streams'][0]
-        if not j['format']['format_name'].startswith('wav'): raise RuntimeError(f'not wav: {info}')
+        if not j['format']['format_name'].startswith('wav'):
+            conv = raw + '.conv.wav'
+            sh(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-ar', '44100', '-ac', '2', '-c:a', 'pcm_s16le', conv])
+            os.replace(conv, raw); print(f"  converted {j['format']['format_name']} -> wav", flush=True)
         dst = os.path.join(d, f"{t['n']:02d} {safe(artist)} - {safe(t['title'])}.wav")
         sh([PY, TAG, '--title', t['title'], '--artist', artist, '--album', rtitle, '--album-artist', artist, '--year', year,
             '--track', f"{t['n']}/{n}", '--genre', genre, '--label', label, '--url', f'https://njkmusic.com/music/{slug}', '--cover', cover, raw, dst])
