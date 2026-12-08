@@ -24,7 +24,7 @@
   "Beatport": "https://www.beatport.com/release/calm-kettle-micro-downtempo/5927675?a_aid=69dac828ced75",
   "Bandcamp": "https://bandcamp.com/search?q=Calm%20Kettle%20Micro%20Downtempo%20Calm%20Spirit%20Music",
   "spotify_embed": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"352\" title=\"Spotify Embed: Calm Kettle: Micro Downtempo\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/album/4Sa8WlmQ4kssW28WT55MKR?utm_source=oembed\"></iframe>",
-  "youtube_embed": null,
+  "youtube_embed": "https://www.youtube.com/watch?v=8nVSil8E-lI",
   "Cover": {
     "url": "/images/music/calm-kettle-micro-downtempo.jpg",
     "formats": {
