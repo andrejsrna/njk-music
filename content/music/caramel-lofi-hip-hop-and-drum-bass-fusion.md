@@ -24,7 +24,7 @@
   "Beatport": "https://www.beatport.com/release/caramel-lofi-hip-hop-and-drum-bass-fusion/5923936?a_aid=69dac828ced75",
   "Bandcamp": "https://bandcamp.com/search?q=Caramel%20Lofi%20Hip%20Hop%20and%20Drum%20Bass%20Fusion%20Chill%20Music%20Motif",
   "spotify_embed": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"352\" title=\"Spotify Embed: Caramel: Lofi Hip Hop and Drum &amp; Bass Fusion\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/album/16WTp0RIoaesMQAcMlOu5p?utm_source=oembed\"></iframe>",
-  "youtube_embed": null,
+  "youtube_embed": "https://www.youtube.com/watch?v=yBgK3ILDDe4",
   "Cover": {
     "url": "/images/music/caramel-lofi-hip-hop-and-drum-bass-fusion.jpg",
     "formats": {
