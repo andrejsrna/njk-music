@@ -24,7 +24,7 @@
   "Beatport": "https://www.beatport.com/release/polar-chill-uk-temperatures/6766717?a_aid=69dac828ced75",
   "Bandcamp": "https://bandcamp.com/search?q=Polar%20Chill%20uk%20temperatures%20Chill%20Music%20Motif",
   "spotify_embed": "<iframe style=\"border-radius: 12px\" width=\"100%\" height=\"352\" title=\"Spotify Embed: Polar Chill: uk temperatures\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/album/6tqqt0miygBPBCufF3kJXk?utm_source=oembed\"></iframe>",
-  "youtube_embed": null,
+  "youtube_embed": "https://www.youtube.com/watch?v=jb28O8q5iOQ",
   "Cover": {
     "url": "/images/music/polar-chill-uk-temperatures.jpg",
     "formats": {
