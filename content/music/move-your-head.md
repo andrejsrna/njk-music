@@ -24,7 +24,7 @@
   "Beatport": "https://www.beatport.com/search/releases?q=Move%20Your%20Head%20Chill%20Music%20Motif",
   "Bandcamp": "https://bandcamp.com/search?q=Move%20Your%20Head%20Chill%20Music%20Motif",
   "spotify_embed": null,
-  "youtube_embed": null,
+  "youtube_embed": "https://www.youtube.com/watch?v=Wv_mv96q1mE",
   "Cover": {
     "url": "/images/music/move-your-head.jpg",
     "formats": {
