@@ -24,7 +24,7 @@
   "Beatport": null,
   "Bandcamp": "https://bandcamp.com/search?q=Deep%20Focus%20EP%20Chill%20Music%20Motif",
   "spotify_embed": null,
-  "youtube_embed": null,
+  "youtube_embed": "https://www.youtube.com/watch?v=ETb8XiwTOmM",
   "Cover": {
     "url": "/images/music/deep-focus-ep.jpg",
     "formats": {
