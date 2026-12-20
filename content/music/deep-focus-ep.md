@@ -2,7 +2,7 @@
 {
   "slug": "deep-focus-ep",
   "Title": "Deep Focus EP",
-  "Description": "Deep focus music for studying and deep work from Chill Music Motif: five calm lofi tracks, about 16 minutes, from a soft Rhodes start to a slow wind-down. Out December 18, 2026; pre-save it now, watch the full mix on YouTube from release day, or buy the full EP as WAV for €5 or single tracks for €1.50.",
+  "Description": "Deep focus music for studying and deep work from Chill Music Motif: five calm lofi tracks, about 16 minutes, from a soft Rhodes start to a slow wind-down. Out now on Spotify, Apple Music and all major stores, with the full mix on YouTube, or buy the full EP as WAV for €5 or single tracks for €1.50.",
   "genre": {
     "Genres": "Lofi Hip Hop"
   },
@@ -11,19 +11,19 @@
     "slug": "chill-music-motif",
     "short": "CMM"
   },
-  "Spotify": null,
-  "AppleMusic": null,
-  "iTunes": null,
-  "YouTubeMusic": null,
-  "Amazon": null,
-  "Pandora": null,
-  "Deezer": null,
-  "Tidal": null,
+  "Spotify": "https://open.spotify.com/album/3jk6ySKeqXxOuHh4H6uXTN",
+  "AppleMusic": "https://music.apple.com/us/album/deep-focus-ep-ep/6843140984",
+  "iTunes": "https://music.apple.com/us/album/deep-focus-ep-ep/6843140984?uo=4",
+  "YouTubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_kWOr37O4vKmZoqs0Yb04RQw6cgTovcPNc",
+  "Amazon": "https://music.amazon.com/albums/B0HTVRRCR7",
+  "Pandora": "https://www.pandora.com/search/Deep%20Focus%20EP%20Chill%20Music%20Motif",
+  "Deezer": "https://www.deezer.com/album/1162594252",
+  "Tidal": "https://listen.tidal.com/album/585138375",
   "iHeartRadio": "https://www.iheart.com/search/?q=Deep%20Focus%20EP%20Chill%20Music%20Motif",
-  "Boomplay": null,
+  "Boomplay": "https://www.boomplay.com/albums/146359691",
   "Beatport": null,
   "Bandcamp": "https://bandcamp.com/search?q=Deep%20Focus%20EP%20Chill%20Music%20Motif",
-  "spotify_embed": null,
+  "spotify_embed": "<iframe data-testid=\"embed-iframe\" style=\"border-radius:12px\" src=\"https://open.spotify.com/embed/album/3jk6ySKeqXxOuHh4H6uXTN?utm_source=generator\" width=\"100%\" height=\"352\" frameBorder=\"0\" allowfullscreen=\"\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
   "youtube_embed": "https://www.youtube.com/watch?v=ETb8XiwTOmM",
   "Cover": {
     "url": "/images/music/deep-focus-ep.jpg",
@@ -33,11 +33,11 @@
       }
     }
   },
-  "upc": null,
+  "upc": "721900479054",
   "recordLabel": "5767746 Records DK",
   "hyperfollow": "https://distrokid.com/hyperfollow/chillmusicmotif/deep-focus-ep",
   "createdAt": "2026-12-04T00:00:00.000Z",
-  "updatedAt": "2026-12-04T00:00:00.000Z",
+  "updatedAt": "2026-12-20T00:00:00.000Z",
   "publishedAt": "2026-12-18T00:00:00.000Z",
   "pubDate": "2026-12-18T00:00:00.000Z"
 }
@@ -61,7 +61,7 @@ Total running time: 15:45.
 
 ## Watch on YouTube
 
-Videos premiere on the [Chill Music Motif YouTube channel](https://www.youtube.com/channel/UCNKl4WgVcyzuejcbrwjA4kw):
+Watch on the [Chill Music Motif YouTube channel](https://www.youtube.com/channel/UCNKl4WgVcyzuejcbrwjA4kw):
 
 - [Full EP mix (15:45)](https://youtu.be/ETb8XiwTOmM), December 18, 2026
 - [First Coffee](https://youtu.be/J9XAhjEC6Wk), December 21, 2026
@@ -79,7 +79,14 @@ Videos premiere on the [Chill Music Motif YouTube channel](https://www.youtube.c
 
 ## Stream the release
 
-`Deep Focus EP` is out on December 18, 2026. [Pre-save it on Spotify, Apple Music and other stores via HyperFollow](https://distrokid.com/hyperfollow/chillmusicmotif/deep-focus-ep); direct store links will be added here after release.
+`Deep Focus EP` is out now (December 18, 2026):
+
+- [Spotify](https://open.spotify.com/album/3jk6ySKeqXxOuHh4H6uXTN)
+- [Apple Music](https://music.apple.com/us/album/deep-focus-ep-ep/6843140984)
+- [YouTube Music](https://music.youtube.com/playlist?list=OLAK5uy_kWOr37O4vKmZoqs0Yb04RQw6cgTovcPNc)
+- [Amazon Music](https://music.amazon.com/albums/B0HTVRRCR7)
+- [Deezer](https://www.deezer.com/album/1162594252)
+- [TIDAL](https://listen.tidal.com/album/585138375)
 
 ## Buy & download
 
@@ -89,6 +96,7 @@ Videos premiere on the [Chill Music Motif YouTube channel](https://www.youtube.c
 
 - Artist / label: Chill Music Motif
 - Release date: December 18, 2026
+- UPC: `721900479054`
 - Genre: Lofi Hip Hop
 - Format: Five-track EP
 
