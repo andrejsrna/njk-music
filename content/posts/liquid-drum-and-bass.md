@@ -125,6 +125,7 @@ It fits:
 - evening playlists
 - concentration sessions
 - train rides and night drives
+- runs, because the tempo stays close to 174 BPM (see our [running music picks](/running-music))
 - background music for modern interiors, lounges, or creative spaces
 
 ### For Creators

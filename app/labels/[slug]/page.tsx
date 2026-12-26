@@ -56,8 +56,10 @@ const GUIDES: Record<string, [string, string][]> = {
   "no-copyright-gaming-music": [
     ["Best background music for gaming videos", "/news/best-background-music-for-gaming-videos"],
     ["Video game music genres", "/news/gaming-genres-music"],
+    ["Rap beats", "/rap-beats"],
+    ["Epic music", "/epic-music"],
   ],
-  "jazz-and-bass": [["What is liquid drum and bass?", "/news/liquid-drum-and-bass"]],
+  "jazz-and-bass": [["What is liquid drum and bass?", "/news/liquid-drum-and-bass"], ["Running music at 174 BPM", "/running-music"]],
   "calm-spirit-music": [["Calm music for meditation, sleep and focus", "/news/calm-music-for-meditation-sleep-and-focus"]],
   "chill-music-motif": [["Focus music for studying and work", "/news/focus-music-for-studying-and-work"]],
 };

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { getMusicData } from "@/app/hooks/useMusicQuery";
 import { getPosts } from "@/app/lib/posts";
 import { getCanonicalUrl } from "@/lib/env";
+import { LANDING_LIST } from "@/lib/landings";
 import { LABEL_LIST } from "@/lib/site";
 import { slugify } from "@/lib/utils";
 
@@ -60,6 +61,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         changeFrequency: path === "/" ? "weekly" : "monthly",
         priority,
       })
+    ),
+    ...LANDING_LIST.map(
+      ({ path }): SitemapEntry => ({ url: getCanonicalUrl(path), changeFrequency: "monthly", priority: 0.8 })
     ),
     ...LABEL_LIST.map(
       (label): SitemapEntry => ({

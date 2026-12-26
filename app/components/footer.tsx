@@ -110,6 +110,12 @@ export default function Footer() {
             <Link key={label.slug} href={`/labels/${label.slug}`} className={linkCls}>{label.name}</Link>
           ))}
         </nav>
+        <nav aria-label="Music by use" className="flex flex-col gap-2.5 text-sm md:flex-[0_1_180px]">
+          <span className={colHead}>Music for</span>
+          <Link href="/rap-beats" className={linkCls}>Rap beats</Link>
+          <Link href="/running-music" className={linkCls}>Running music</Link>
+          <Link href="/epic-music" className={linkCls}>Epic music</Link>
+        </nav>
         <nav aria-label="Support" className="flex flex-col gap-2.5 text-sm md:flex-[0_1_180px]">
           <span className={colHead}>Support</span>
           <Link href="/help" className={linkCls}>Help centre</Link>

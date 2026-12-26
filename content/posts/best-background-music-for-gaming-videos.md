@@ -113,7 +113,7 @@ Here are practical starting points from the NJK Music catalog:
 - [Lofi Gaming Tape vol. 2](/music/lofi-gaming-2) — best for long-form videos and chilled creator content
 - [Phonk Songs Ultimate](/music/phonk-songs-ultimate) — best for aggressive short-form edits and punchy clips
 - [No Copyright Gaming Music Presents Liquid DnB](/music/no-copyright-liquid-dnb) — best for fast movement with smoother energy
-- [No Copyright Gaming Music Presents East Coast Hip Hop](/music/no-copyright-music-east-coast-hip-hop) — best for confident intros, commentary, and urban gaming edits
+- [No Copyright Gaming Music Presents East Coast Hip Hop](/music/no-copyright-music-east-coast-hip-hop) — best for confident intros, commentary, and urban gaming edits (more in our [rap beats list](/rap-beats))
 
 If you are not sure where to begin, choose the track based on the job it needs to do. Use energetic tracks for moments that need impact. Use smoother tracks when the viewer needs to listen, learn, or stay with the video for longer.
 

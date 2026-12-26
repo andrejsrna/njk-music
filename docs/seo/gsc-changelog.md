@@ -17,3 +17,12 @@
 - Nové články: `/news/calm-music-for-meditation-sleep-and-focus` (calm music, relaxing ambient; Calm Spirit) a `/news/focus-music-for-studying-and-work` (focus/study/concentration music; Chill Music Motif + lofi tapes + liquid DnB). Bez zdravotných tvrdení o 528Hz.
 - Label stránky: „Read the guide“ linky (NCGM, Jazz & Bass, Calm Spirit, Chill Music Motif).
 - Gaming články linkujú na `/labels/no-copyright-gaming-music#tracklist`.
+
+## 2026-12-26: 3 nové landing pages
+
+- `/rap-beats`: rap beats (US 1700, KD 7), rap background music (US 300, KD 2), rap instrumentals (US 150, KD 0).
+- `/running-music`: workout music (GB 450, KD 6), running music (GB 400, KD 1).
+- `/epic-music`: epic music (GB 350, KD 2).
+- Obsah v `lib/landings.ts`, šablóna `app/components/landing/LandingPage.tsx`. BPM merané z 30 s ukážok (Deezer).
+- Interné odkazy: footer, label No Copyright Gaming Music a Jazz & Bass, články gaming-genres-music, liquid-drum-and-bass, best-background-music-for-gaming-videos. Sitemap doplnená.
+- Jazz & Bass releasy sú na `/running-music` označené ako rights-managed (licencia pre videá).

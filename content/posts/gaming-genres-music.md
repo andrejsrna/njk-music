@@ -52,7 +52,7 @@ These styles are perfect for:
 - Epic boss battles
 - Emotional cutscenes or character moments
 
-**Recommended playlist:** [Fantasy & RPG Ambience Collection](/music)
+**Recommended tracks:** [Epic music for RPGs, trailers and boss fights](/epic-music)
 
 **Ideal for games like:**  
 *Skyrim, The Witcher 3, Dragon Age, Elden Ring, Final Fantasy XV*
